@@ -1,1 +1,1 @@
-t
+Tot slot heb ik de website getest, ik heb gekeken of alles goed werkte zoals ik het wilde en ook heb ik het op een kleiner scherm getest, namelijk mijn telefoon. foto:
