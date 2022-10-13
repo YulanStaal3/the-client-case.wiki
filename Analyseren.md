@@ -5,4 +5,7 @@ Ik heb gebruik gemaakt van analyseren bij deze opdracht, door eerst goed te luis
 ## Debriefing
 
 ![Unknown](https://user-images.githubusercontent.com/112861488/195570474-a6b7b6d3-e55b-4c27-8566-c1503f363e05.jpeg)
-![Unknown-1](https://user-images.githubusercontent.com/112861488/195570494-6b9d1331-4214-412a-9762-a07d0cf337c3.jpeg)
+
+![Schermafbeelding 2022-10-13 om 12 16 46](https://user-images.githubusercontent.com/112861488/195570992-b342de64-4e36-46db-842a-db22d22dfb99.jpeg)
+![Schermafbeelding 2022-10-13 om 12 16 49](https://user-images.githubusercontent.com/112861488/195571013-4cb4b7ad-f340-477e-ad07-0175214d83b9.jpeg)
+
